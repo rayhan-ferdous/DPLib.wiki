@@ -2,7 +2,7 @@ Using debug is very easy. Whenever any objects state changes, call a debug level
 By object state change, we mean - change in any kind of variable, identifier, reference, list, dictionary etc.
 
 Just keep in mind these points:
-1. If the change is happening inside a nested loop statement, then use debug in the inside most scope. It will automatically cover all the changes.
+1. If the change is happening inside a nested loop statement, then use debug in the innermost scope. It will automatically cover all the changes.
 2. If it is about condition check or simple console output with print statement, then don't use debug because they are not changing any object sate. But you have to use debug inside an if statement's scope if it is changing any state.
 
 ```python
@@ -52,7 +52,7 @@ for i in range(1, 10):
         for k in range(1, 30):
             y = something new
             x = really new value
-            deb.debug(str(locals()))    # inside most place in a loop
+            deb.debug(str(locals()))    # innermost place in a loop
             
 print 'main module scope ends'
 
