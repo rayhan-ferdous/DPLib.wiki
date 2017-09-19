@@ -25,7 +25,7 @@ print 'main module scope ends'
 Now, look at this modified toy code snippet with Info level logging with
 `info_start.info(str(locals()))`
 and
-`info_end.info('return object name' + str(locals()))    # pass the return identifier name as info message`
+`info_end.info('return object name' + str(locals()))`
 
 ```python
 info_start.info(str(locals()))
