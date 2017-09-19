@@ -18,7 +18,7 @@ logging.disable(logging.CRITICAL)
 
 
 ```python
-# to re enable all logging
+# to re-enable all logging
 logging.disable(logging.NOTSET)
 ```
 
